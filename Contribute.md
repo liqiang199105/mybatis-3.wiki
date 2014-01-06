@@ -2,11 +2,11 @@ There are many ways to contribute to the project.
 
 - Be active and helpful on [the mailing list](http://groups.google.com/group/mybatis-user).
 - Report bugs by creating issues on [the tracker](https://github.com/mybatis/mybatis-3/issues).
-  - The best way to report a bug is to create a failing test case. Please see the [Contribute code](ContributionGuide#contribute-code) section.
+  - The best way to report a bug is to create a failing test case. Please see the [Contribute code](Contribute#contribute-code) section.
 - Create a new feature or modification.
   - Discuss your changes on [the mailing list](http://groups.google.com/group/mybatis-user) to get feedback from the community.
-  - If you have a patch with unit tests, send a pull request. Please see the [Contribute code](#contribute-code) section.
-- Improve documentation. Documentations are placed under [src/site](https://github.com/mybatis/mybatis-3/tree/master/src/site) directory in [the xdoc format](http://maven.apache.org/doxia/references/xdoc-format.html), so it is basically the same as creating a patch to contribute documentation changes. Please see the [Contribute code](#contribute-code) section.
+  - If you have a patch with unit tests, send a pull request. Please see the [Contribute code](Contribute#contribute-code) section.
+- Improve documentation. Documentations are placed under [src/site](https://github.com/mybatis/mybatis-3/tree/master/src/site) directory in [the xdoc format](http://maven.apache.org/doxia/references/xdoc-format.html), so it is basically the same as creating a patch to contribute documentation changes. Please see the [Contribute code](Contribute#contribute-code) section.
 
 ## Contribute code
 
