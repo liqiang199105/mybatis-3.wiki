@@ -3,7 +3,7 @@ MyBatis is published on Maven Central repository, so all you have to do is to ad
 <dependency>
   <groupId>org.mybatis</groupId>
   <artifactId>mybatis</artifactId>
-  <version>3.2.3</version>
+  <version>3.2.5</version>
 </dependency>
 ```
 In case you are willing to test the _next_ version which may contain fixes and improvements committed after the last release, SNAPSHOT is available on the Sonatype's snapshots repository.  
