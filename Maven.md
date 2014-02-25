@@ -6,6 +6,9 @@ MyBatis is published on Maven Central repository, so all you have to do is to ad
   <version>3.2.5</version>
 </dependency>
 ```
+
+## Snapshot
+
 In case you are willing to test the _next_ version which may contain fixes and improvements committed after the last release, SNAPSHOT is available on the Sonatype's snapshots repository.  
 Please add the following to your project's pom.xml or to a profile defined in your settings.xml.
 ```xml
@@ -15,3 +18,4 @@ Please add the following to your project's pom.xml or to a profile defined in yo
   <url>https://oss.sonatype.org/content/repositories/snapshots</url>
 </repository>
 ```
+If the latest released version is ```3.2.5```, the snapshot version would be ```3.2.6-SNAPSHOT```.
